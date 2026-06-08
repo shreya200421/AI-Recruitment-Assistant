@@ -1,0 +1,22 @@
+Name: Rahul Sharma
+
+Education:
+B.Tech Computer Science
+
+Skills:
+HTML
+CSS
+JavaScript
+React
+Node.js
+MongoDB
+
+Experience:
+6 Months Internship
+
+Projects:
+E-Commerce Website
+Online Food Ordering System
+
+Career Goal:
+Full Stack Developer

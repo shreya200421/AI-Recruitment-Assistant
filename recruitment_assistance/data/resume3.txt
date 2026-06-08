@@ -1,0 +1,22 @@
+Name: Priya Verma
+
+Education:
+B.Tech Information Technology
+
+Skills:
+Python
+SQL
+Power BI
+Excel
+Tableau
+Statistics
+
+Experience:
+8 Months Internship
+
+Projects:
+Sales Dashboard Analysis
+Customer Churn Prediction
+
+Career Goal:
+Data Analyst

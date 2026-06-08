@@ -1,0 +1,22 @@
+Name: Arjun Mehta
+
+Education:
+B.Tech Computer Science
+
+Skills:
+AWS
+Docker
+Kubernetes
+Linux
+Terraform
+CI/CD
+
+Experience:
+1.5 Years Internship
+
+Projects:
+Cloud Infrastructure Automation
+Microservices Deployment Platform
+
+Career Goal:
+Cloud Engineer

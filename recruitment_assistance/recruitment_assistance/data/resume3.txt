@@ -1,0 +1,7 @@
+name: Divij Sharma
+Education: BTech AIML
+Skills: python, TensorFlow,Computer Vision, Deep Learning
+Experience: 10 months
+Projects: Face Recognition System
+
+Object Detection Model

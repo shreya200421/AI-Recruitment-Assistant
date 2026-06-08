@@ -1,0 +1,14 @@
+name:shreya singh
+skills: python,tensorflow,machine learning ,SQL
+education:btech cse AIML
+EXPERIENCE: 1 year internship
+projects: hand sign recongnisation, ai recritment assistantname:shreya singh
+skills: python,tensorflow,machine learning ,SQL
+education:btech cse AIML
+EXPERIENCE: 1 year internship
+projects: hand sign recongnisation, ai recritment assistant 
+
+
+
+
+

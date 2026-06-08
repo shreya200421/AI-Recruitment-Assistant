@@ -1,0 +1,17 @@
+Name: Shreya Singh
+
+Education:
+B.Tech CSE AIML
+
+Skills:
+Python
+SQL
+Machine Learning
+TensorFlow
+
+Experience:
+1 Internship
+
+Projects:
+Hand Sign Recognition
+AI Recruitment Assistant

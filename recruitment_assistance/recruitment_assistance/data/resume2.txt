@@ -1,0 +1,7 @@
+name= Rahul Sharma
+Education= Btch CSE AIML
+Experience: 3 months internship
+projects:E-Commerce Website
+
+Inventory Management System
+skills= Java,spring boot,MySQL

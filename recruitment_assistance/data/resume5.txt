@@ -1,0 +1,22 @@
+Name: Neha Gupta
+
+Education:
+B.Tech AIML
+
+Skills:
+Python
+Deep Learning
+TensorFlow
+PyTorch
+Computer Vision
+OpenCV
+
+Experience:
+1 Year Internship
+
+Projects:
+Face Recognition System
+Object Detection using YOLO
+
+Career Goal:
+AI Engineer
