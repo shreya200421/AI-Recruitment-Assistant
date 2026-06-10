@@ -1,9 +1,28 @@
+# Environment variables
 .env
-.DS_Store
+.env*
+*.env
+
+# Python
 __pycache__/
 *.pyc
-recruitment_assistance_backup/
-AI-Recruitment-Assistant.zip
-.env*
-.en
-.env*
+
+# Virtual environments
+venv/
+
+# macOS
+.DS_Store
+
+# ChromaDB
+chroma_db/
+*.sqlite3
+*.bin
+
+# ADK
+.adk/
+
+# Session files
+session.db
+
+# Logs
+*.log
